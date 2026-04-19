@@ -1,0 +1,19 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# R and runtime artifacts
+backend/.Rhistory
+backend/.RData
+backend/dataset/uploaded_reviews.csv
+backend/dataset/sentiment_model.rds
+backend/data/analysis_history.csv
+
+# Env files
+backend/.env
+frontend/.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

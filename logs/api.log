@@ -1,0 +1,126 @@
+[2026-04-19T11:42:26][INFO][startup] No saved model found. Train one via /train-model.
+
+[2026-04-19T11:42:52][INFO][startup] No saved model found. Train one via /train-model.
+
+[2026-04-19T11:58:09][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T11:58:48][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:00:22][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:00:36][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:05:42][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:24:22][INFO][/train-model] Training request received
+
+[2026-04-19T12:24:22][INFO][/train-model] Using dataset: C:/Users/dhivs/OneDrive/Documents/ECOMMERCE-NEW-PRO-main/dataset/builtin_training_data.csv
+
+[2026-04-19T12:24:22][INFO][/train-model] [10%] Loading dataset
+
+[2026-04-19T12:24:22][INFO][/train-model] [25%] Validating columns and labels
+
+[2026-04-19T12:24:22][INFO][/train-model] [55%] Building TF-IDF feature matrix
+
+[2026-04-19T12:24:23][INFO][/train-model] [75%] Cross-validating Naive Bayes and SVM
+
+[2026-04-19T12:24:27][INFO][/train-model] [90%] Training final models (best: Support Vector Machine )
+
+[2026-04-19T12:24:28][INFO][/train-model] [100%] Training complete
+
+[2026-04-19T12:24:28][INFO][/train-model] Training complete. Best model: Support Vector Machine
+
+[2026-04-19T12:33:24][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:35:27][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/amazon.com max: 120
+
+[2026-04-19T12:35:29][ERROR][/analyze-url] Scrape failed: No review-like text could be extracted from the URL. If this is a Trustpilot page, ensure the URL format is: https://www.trustpilot.com/review/company.com
+
+[2026-04-19T12:36:10][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/netflix.com max: 120
+
+[2026-04-19T12:36:10][ERROR][/analyze-url] Scrape failed: No review-like text could be extracted from the URL. If this is a Trustpilot page, ensure the URL format is: https://www.trustpilot.com/review/company.com
+
+[2026-04-19T12:36:58][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/example.com max: 120
+
+[2026-04-19T12:36:58][ERROR][/analyze-url] Scrape failed: No review-like text could be extracted from the URL. If this is a Trustpilot page, ensure the URL format is: https://www.trustpilot.com/review/company.com
+
+[2026-04-19T12:37:26][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/booking.com max: 120
+
+[2026-04-19T12:37:26][ERROR][/analyze-url] Scrape failed: No review-like text could be extracted from the URL. If this is a Trustpilot page, ensure the URL format is: https://www.trustpilot.com/review/company.com
+
+[2026-04-19T12:37:59][INFO][/analyze-text] Predicted: Positive
+
+[2026-04-19T12:41:07][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:42:20][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/amazon.com max: 120
+
+[2026-04-19T12:42:20][ERROR][/analyze-url] Scrape failed: No review-like text could be extracted from the URL. If this is a Trustpilot page, ensure the URL format is: https://www.trustpilot.com/review/company.com
+
+[2026-04-19T12:44:44][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:45:39][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/amazon.com max: 120
+
+[2026-04-19T12:45:40][INFO][/analyze-url] Done. Reviews: 12
+
+[2026-04-19T12:47:26][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/ecommerce-today.com max: 120
+
+[2026-04-19T12:47:27][INFO][/analyze-url] Done. Reviews: 12
+
+[2026-04-19T12:48:30][INFO][/analyze-text] Predicted: Positive
+
+[2026-04-19T12:56:45][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T12:58:14][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/amazon.com max: 500
+
+[2026-04-19T12:58:16][INFO][/analyze-url] Done. Reviews: 500
+
+[2026-04-19T13:06:51][INFO][/train-model] Training request received
+
+[2026-04-19T13:06:51][INFO][/train-model] Using dataset: C:/Users/dhivs/OneDrive/Documents/ECOMMERCE-NEW-PRO-main/dataset/builtin_training_data.csv
+
+[2026-04-19T13:06:51][INFO][/train-model] [10%] Loading dataset
+
+[2026-04-19T13:06:51][INFO][/train-model] [25%] Validating columns and labels
+
+[2026-04-19T13:06:51][INFO][/train-model] [55%] Building TF-IDF feature matrix
+
+[2026-04-19T13:06:52][INFO][/train-model] [75%] Cross-validating Naive Bayes and SVM
+
+[2026-04-19T13:06:55][INFO][/train-model] [90%] Training final models (best: Support Vector Machine )
+
+[2026-04-19T13:06:56][INFO][/train-model] [100%] Training complete
+
+[2026-04-19T13:06:56][INFO][/train-model] Training complete. Best model: Support Vector Machine
+
+[2026-04-19T13:07:23][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/www.ecommercechris.com max: 500
+
+[2026-04-19T13:07:32][INFO][/analyze-url] Done. Reviews: 500
+
+[2026-04-19T13:08:09][INFO][/analyze-text] Predicted: Negative
+
+[2026-04-19T13:08:13][INFO][/analyze-text] Predicted: Negative
+
+[2026-04-19T13:08:42][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T13:09:12][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/ecomgraduates.com max: 500
+
+[2026-04-19T13:09:22][INFO][/analyze-url] Done. Reviews: 500
+
+[2026-04-19T13:11:06][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T13:16:24][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T13:23:51][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T13:24:09][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T13:25:05][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T13:34:20][INFO][startup] Pre-loaded model: Support Vector Machine
+
+[2026-04-19T13:34:56][INFO][/analyze-url] Scraping: https://www.trustpilot.com/review/ecomgraduates.com max: 500
+
+[2026-04-19T13:35:01][INFO][/analyze-url] Done. Reviews: 500
+
+[2026-04-19T13:36:00][INFO][startup] Pre-loaded model: Support Vector Machine
+
